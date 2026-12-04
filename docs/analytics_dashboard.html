@@ -63,7 +63,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
 <body>
 <header>
   <h1>加密信号引擎 — 分析实验室</h1>
-  <div class="meta">2026年12月04日 02:01 UTC &nbsp;|&nbsp; <a href="unified_dashboard.html">&larr; Dashboard</a> &nbsp;|&nbsp; <a href="engine_edge_dashboard.html">引擎 Edge 实验室 →</a></div>
+  <div class="meta">2026年12月04日 02:06 UTC &nbsp;|&nbsp; <a href="unified_dashboard.html">&larr; Dashboard</a> &nbsp;|&nbsp; <a href="engine_edge_dashboard.html">引擎 Edge 实验室 →</a></div>
 </header>
 <div class="container">
 
@@ -76,7 +76,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   </div>
   <div class="summary-grid cols8" style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:16px">
   <div><span class="big">0</span><span class="lbl">已平仓（TP/SL/EXP）</span></div>
-  <div><span class="big warn">901</span><span class="lbl">无效信号</span></div>
+  <div><span class="big warn">902</span><span class="lbl">无效信号</span></div>
   <div><span class="big neg">0%</span><span class="lbl">胜率</span></div>
   <div><span class="big neg">0%</span><span class="lbl">止损率</span></div>
   <div><span class="big neg">+0.00R</span><span class="lbl">期望值</span></div>
@@ -168,7 +168,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   <td class="mono" style="color:var(--dim);font-size:11px">12月03日 23:36</td>
   <td><strong>ETH</strong></td>
   <td><span class="badge b-buy">BUY</span></td>
-  <td><span class="badge b-open">SETUP</span></td>
+  <td><span class="badge b-invalid">INVALIDATED</span></td>
   <td class="mono">1,615.60</td>
   <td class="mono">1,600.37</td>
   <td class="mono">1,662.60</td>
@@ -1150,7 +1150,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
     <span style="color:var(--dim);font-size:11px;margin-left:auto">BTC · PAXG · Proximity 0.30% · Sweep 4 candele</span>
   </div>
   <div class="summary-grid cols9" style="border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:16px">
-  <div><span class="big">1040</span><span class="lbl">已平仓</span></div>
+  <div><span class="big">1042</span><span class="lbl">已平仓</span></div>
   <div><span class="big neg">14.3%</span><span class="lbl">胜率</span></div>
   <div><span class="big" style="color:var(--accent4)">29.2%</span><span class="lbl">Stadio2 Rate</span></div>
   <div><span class="big" style="color:var(--accent5)">18.6%</span><span class="lbl">BE Rate</span></div>
@@ -1158,7 +1158,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   <div><span class="big pos">+0.23R</span><span class="lbl">期望值</span></div>
   <div><span class="big">2.61</span><span class="lbl">Avg R/R</span></div>
   <div><span class="big neg">25.2</span><span class="lbl">Avg MAE</span></div>
-  <div><span class="big pos">27.4</span><span class="lbl">Avg MFE</span></div>
+  <div><span class="big pos">27.3</span><span class="lbl">Avg MFE</span></div>
 </div>
   <div class="grid-2">
     <div class="card">
@@ -1175,7 +1175,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   <td class="mono pos">147.3</td>
 </tr><tr>
   <td><strong>XAU_USD</strong></td>
-  <td class="mono">559</td>
+  <td class="mono">561</td>
   <td class="mono neg">13.2%</td>
   <td class="mono pos">+0.15R</td>
   <td class="mono neg">6.1</td>
@@ -1203,14 +1203,14 @@ tr.hl td{background:rgba(79,255,176,.06)}
     <th>Avg MAE</th><th>Avg MFE</th>
   </tr></thead><tbody><tr>
   <td><strong>BUY</strong></td>
-  <td class="mono">492</td>
+  <td class="mono">493</td>
   <td class="mono neg">13.0%</td>
-  <td class="mono pos">+0.13R</td>
+  <td class="mono pos">+0.12R</td>
   <td class="mono neg">21.3</td>
   <td class="mono pos">20.0</td>
 </tr><tr>
   <td><strong>SELL</strong></td>
-  <td class="mono">548</td>
+  <td class="mono">549</td>
   <td class="mono neg">15.5%</td>
   <td class="mono pos">+0.32R</td>
   <td class="mono neg">28.7</td>
@@ -1243,7 +1243,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   <td class="mono" style="color:var(--dim);font-size:11px">12月04日 02:01</td>
   <td><strong>XAU_USD</strong></td>
   <td><span class="badge b-buy">BUY</span></td>
-  <td><span class="badge b-open">OPEN</span></td>
+  <td><span class="badge b-sl">SL</span></td>
   <td class="mono">3,737.76</td>
   <td class="mono">3,731.36</td>
   <td class="mono">3,755.87</td>
@@ -1255,7 +1255,7 @@ tr.hl td{background:rgba(79,255,176,.06)}
   <td class="mono" style="color:var(--dim);font-size:11px">12月04日 01:46</td>
   <td><strong>XAU_USD</strong></td>
   <td><span class="badge b-sell">SELL</span></td>
-  <td><span class="badge b-open">OPEN</span></td>
+  <td><span class="badge b-be">BE_HIT</span></td>
   <td class="mono">3,735.66</td>
   <td class="mono">3,746.73</td>
   <td class="mono">3,713.53</td>
