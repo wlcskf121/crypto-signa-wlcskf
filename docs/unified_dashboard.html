@@ -65,19 +65,33 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
 <body>
 <header>
   <h1>加密信号引擎 — 总览</h1>
-  <div class="meta">2026年12月07日 19:56 北京时间 &nbsp;|&nbsp; <a href="analytics_dashboard.html">分析实验室 →</a></div>
+  <div class="meta">2026年12月07日 20:06 北京时间 &nbsp;|&nbsp; <a href="analytics_dashboard.html">分析实验室 →</a></div>
 </header>
 <div class="container">
 
   <div class="section-title tt">⚡ TT — 方向 · 位置 · 流动性</div>
   <div class="kpi-row" style="border-top:2px solid #f472b6;margin-bottom:16px">
- <div><span class="big">0</span><span class="lbl">当前未平仓</span></div>
+ <div><span class="big">1</span><span class="lbl">当前未平仓</span></div>
  <div><span class="big">0</span><span class="lbl">累计已平仓</span></div>
  <div><span class="big neg">0%</span><span class="lbl">胜率</span></div>
  <div><span class="big neg">+0.00R</span><span class="lbl">期望值</span></div>
 </div>
-  <div class="card"><div class="ch"><span class="pulse pulse-tt"></span>活跃信号 — TT</div>
- <table><tbody><tr class="empty-row"><td colspan="10">暂无活跃信号。等待 Early Signal。</td></tr></tbody></table></div>
+  <div class="card"><div class="ch"><span class="pulse pulse-tt"></span>活跃信号 — TT (1)</div>
+ <div style="overflow-x:auto"><table><thead><tr>
+    <th>日期</th><th>资产</th><th>方向</th><th>状态</th><th>入场</th><th>止损</th><th>止盈</th>
+    <th>R/R</th><th>POI · PD</th><th>耗时</th>
+ </tr></thead><tbody><tr>
+ <td class="mono" style="color:var(--dim);font-size:11px">12月07日 20:06</td>
+ <td><strong>SOL</strong></td>
+ <td><span class="badge b-buy">BUY</span></td>
+ <td><span class="badge b-waiting">等待中</span></td>
+ <td class="mono">61.8600</td>
+ <td class="mono neg">61.5479</td>
+ <td class="mono">62.4400</td>
+ <td class="mono">1.86</td>
+ <td style="font-size:12px;color:var(--dim)">HL · PREMIUM</td>
+ <td class="mono" style="color:var(--dim)">0.0h (0 根 K 线)</td>
+</tr></tbody></table></div></div>
 
   <div class="divider"></div>
 
@@ -101,7 +115,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td class="mono neg">—</td>
  <td class="mono">—</td>
  <td style="font-size:12px;color:var(--dim)">MODERATE</td>
- <td class="mono" style="color:var(--dim)">1.3h</td>
+ <td class="mono" style="color:var(--dim)">1.5h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 16:21</td>
  <td><strong>XAU_USD</strong></td>
@@ -111,7 +125,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td class="mono neg">—</td>
  <td class="mono">—</td>
  <td style="font-size:12px;color:var(--dim)">MODERATE</td>
- <td class="mono" style="color:var(--dim)">3.6h</td>
+ <td class="mono" style="color:var(--dim)">3.7h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 19:31</td>
  <td><strong>SOL</strong></td>
@@ -121,7 +135,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td class="mono neg">61.5554</td>
  <td class="mono">63.2800</td>
  <td style="font-size:12px;color:var(--dim)">MODERATE</td>
- <td class="mono" style="color:var(--dim)">0.4h</td>
+ <td class="mono" style="color:var(--dim)">0.6h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 18:46</td>
  <td><strong>ETH</strong></td>
@@ -131,7 +145,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td class="mono neg">1,502.02</td>
  <td class="mono">1,451.50</td>
  <td style="font-size:12px;color:var(--dim)">MODERATE</td>
- <td class="mono" style="color:var(--dim)">1.2h</td>
+ <td class="mono" style="color:var(--dim)">1.3h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 10:21</td>
  <td><strong>SOL</strong></td>
@@ -141,47 +155,23 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td class="mono neg">60.9543</td>
  <td class="mono">66.2800</td>
  <td style="font-size:12px;color:var(--dim)">MODERATE</td>
- <td class="mono" style="color:var(--dim)">9.6h</td>
+ <td class="mono" style="color:var(--dim)">9.7h</td>
 </tr></tbody></table></div></div>
 
   <div class="divider"></div>
 
   <div class="section-title trb">🎯 NMC Trend Rider Balanced v1.0</div>
   <div class="kpi-row" style="border-top:2px solid var(--accent4);margin-bottom:16px">
- <div><span class="big">4</span><span class="lbl">当前未平仓</span></div>
- <div><span class="big">1092</span><span class="lbl">累计已平仓</span></div>
- <div><span class="big pos">40.6%</span><span class="lbl">胜率</span></div>
+ <div><span class="big">2</span><span class="lbl">当前未平仓</span></div>
+ <div><span class="big">1094</span><span class="lbl">累计已平仓</span></div>
+ <div><span class="big pos">40.5%</span><span class="lbl">胜率</span></div>
  <div><span class="big pos">+0.47R</span><span class="lbl">期望值</span></div>
 </div>
-  <div class="card"><div class="ch"><span class="pulse pulse-trb"></span>未平仓信号 — Trend Rider Balanced (4)</div>
+  <div class="card"><div class="ch"><span class="pulse pulse-trb"></span>未平仓信号 — Trend Rider Balanced (2)</div>
  <div style="overflow-x:auto"><table><thead><tr>
     <th>日期</th><th>资产</th><th>方向</th><th>入场</th><th>止损</th><th>止盈1</th><th>止盈2</th>
     <th>质量</th><th>ADX</th><th>H1</th><th>开仓时间</th>
  </tr></thead><tbody><tr>
- <td class="mono" style="color:var(--dim);font-size:11px">12月07日 19:45</td>
- <td><strong>ETH</strong></td>
- <td><span class="badge b-buy">BUY</span></td>
- <td class="mono">1,482.10</td>
- <td class="mono neg">1,472.86</td>
- <td class="mono">1,491.33 </td>
- <td class="mono">1,496.80</td>
- <td><span class="badge b-premium">PREMIUM</span></td>
- <td class="mono" style="color:var(--dim)">36.5</td>
- <td style="font-size:12px;color:var(--dim)">BULLISH</td>
- <td class="mono" style="color:var(--dim)">0.2h</td>
-</tr><tr>
- <td class="mono" style="color:var(--dim);font-size:11px">12月07日 19:45</td>
- <td><strong>BTC</strong></td>
- <td><span class="badge b-buy">BUY</span></td>
- <td class="mono">47,701.30</td>
- <td class="mono neg">47,383.10</td>
- <td class="mono">48,019.50 </td>
- <td class="mono">48,281.50</td>
- <td><span class="badge b-premium">PREMIUM</span></td>
- <td class="mono" style="color:var(--dim)">31.5</td>
- <td style="font-size:12px;color:var(--dim)">BULLISH</td>
- <td class="mono" style="color:var(--dim)">0.2h</td>
-</tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 17:30</td>
  <td><strong>SOL</strong></td>
  <td><span class="badge b-buy">BUY</span></td>
@@ -192,7 +182,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td><span class="badge b-premium">PREMIUM</span></td>
  <td class="mono" style="color:var(--dim)">23.4</td>
  <td style="font-size:12px;color:var(--dim)">BULLISH</td>
- <td class="mono" style="color:var(--dim)">2.4h</td>
+ <td class="mono" style="color:var(--dim)">2.6h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 16:30</td>
  <td><strong>XAU_USD</strong></td>
@@ -204,20 +194,35 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td><span class="badge b-premium">PREMIUM</span></td>
  <td class="mono" style="color:var(--dim)">50.7</td>
  <td style="font-size:12px;color:var(--dim)">BULLISH</td>
- <td class="mono" style="color:var(--dim)">3.4h</td>
+ <td class="mono" style="color:var(--dim)">3.6h</td>
 </tr></tbody></table></div></div>
 
   <div class="divider"></div>
 
   <div class="section-title lh">🎯 流动性猎取 v1.0</div>
   <div class="kpi-row" style="border-top:2px solid var(--accent5);margin-bottom:16px">
- <div><span class="big">0</span><span class="lbl">当前未平仓</span></div>
+ <div><span class="big">1</span><span class="lbl">当前未平仓</span></div>
  <div><span class="big">1075</span><span class="lbl">累计已平仓</span></div>
  <div><span class="big neg">14.5%</span><span class="lbl">胜率</span></div>
  <div><span class="big pos">+0.23R</span><span class="lbl">期望值</span></div>
 </div>
-  <div class="card"><div class="ch"><span class="pulse pulse-lh"></span>未平仓信号 — Liquidity Hunter v1.0</div>
- <table><tbody><tr class="empty-row"><td colspan="11">暂无未平仓信号。等待流动性池被扫。</td></tr></tbody></table></div>
+  <div class="card"><div class="ch"><span class="pulse pulse-lh"></span>未平仓信号 — Liquidity Hunter v1.0 (1)</div>
+ <div style="overflow-x:auto"><table><thead><tr>
+    <th>日期</th><th>资产</th><th>方向</th><th>入场</th><th>止损</th><th>止盈</th>
+    <th>R/R</th><th>质量</th><th>价位</th><th>扫描 → 触发</th><th>MAE</th>
+ </tr></thead><tbody><tr>
+ <td class="mono" style="color:var(--dim);font-size:11px">12月07日 20:05</td>
+ <td><strong>XAU_USD</strong></td>
+ <td><span class="badge b-sell">SELL</span></td>
+ <td class="mono">3,755.39</td>
+ <td class="mono neg">3,767.59</td>
+ <td class="mono">3,731.00</td>
+ <td class="mono">2.00</td>
+ <td><span class="badge b-high">HIGH</span></td>
+ <td style="font-size:12px;color:var(--dim)">impulse:XAU_USD:BEARISH:H1:1796605200000 (STRONG)</td>
+ <td style="font-size:12px;color:var(--dim)">SELL → RESTART_ZONE</td>
+ <td class="mono neg">0.0000</td>
+</tr></tbody></table></div></div>
 
   <div class="divider"></div>
 
@@ -243,7 +248,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td><span class="badge b-med">MEDIUM</span></td>
  <td style="font-size:12px;color:var(--dim)">BOS+CHOCH</td>
  <td class="mono neg">1.5900</td>
- <td class="mono" style="color:var(--dim)">0.8h</td>
+ <td class="mono" style="color:var(--dim)">1.0h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 16:46</td>
  <td><strong>XAU_USD</strong></td>
@@ -255,7 +260,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td><span class="badge b-med">MEDIUM</span></td>
  <td style="font-size:12px;color:var(--dim)">BOS+CHOCH</td>
  <td class="mono neg">26.9038</td>
- <td class="mono" style="color:var(--dim)">3.2h</td>
+ <td class="mono" style="color:var(--dim)">3.3h</td>
 </tr><tr>
  <td class="mono" style="color:var(--dim);font-size:11px">12月07日 10:21</td>
  <td><strong>SOL</strong></td>
@@ -267,7 +272,7 @@ tr:last-child td{border-bottom:none} tr:hover td{background:rgba(255,255,255,.02
  <td><span class="badge b-low">LOW</span></td>
  <td style="font-size:12px;color:var(--dim)">CHOCH</td>
  <td class="mono neg">0.5900</td>
- <td class="mono" style="color:var(--dim)">9.6h</td>
+ <td class="mono" style="color:var(--dim)">9.8h</td>
 </tr></tbody></table></div></div>
 
 </div>
